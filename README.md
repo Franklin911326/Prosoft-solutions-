@@ -1,2 +1,2 @@
 # Prosoft-solutions-
-Solutions professionnelles en informatique 
+Solutions professionnelles en informatique.
